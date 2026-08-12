@@ -1,0 +1,588 @@
+{
+  "ar": {
+    "code": "ar",
+    "countries": [
+      "Argentina",
+      "Argentina Republic"
+    ],
+    "filename": "ar.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:50.915198"
+  },
+  "au": {
+    "code": "au",
+    "countries": [
+      "Australia"
+    ],
+    "filename": "au.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.416122"
+  },
+  "br": {
+    "code": "br",
+    "countries": [
+      "Brazil"
+    ],
+    "filename": "br.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:50.976198"
+  },
+  "ca": {
+    "code": "ca",
+    "countries": [
+      "Canada"
+    ],
+    "filename": "ca.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.032711"
+  },
+  "cl": {
+    "code": "cl",
+    "countries": [
+      "Chile"
+    ],
+    "filename": "cl.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:50.989206"
+  },
+  "co": {
+    "code": "co",
+    "countries": [
+      "Colombia"
+    ],
+    "filename": "co.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:57:15.972463"
+  },
+  "de": {
+    "code": "de",
+    "countries": [
+      "Germany"
+    ],
+    "filename": "de.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.073710"
+  },
+  "es": {
+    "code": "es",
+    "countries": [
+      "Spain"
+    ],
+    "filename": "es.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:50.930198"
+  },
+  "fr": {
+    "code": "fr",
+    "countries": [
+      "France"
+    ],
+    "filename": "fr.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.046712"
+  },
+  "gb": {
+    "code": "gb",
+    "countries": [
+      "United Kingdom"
+    ],
+    "filename": "gb.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.100717"
+  },
+  "in": {
+    "code": "in",
+    "countries": [
+      "India"
+    ],
+    "filename": "in.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.407123"
+  },
+  "it": {
+    "code": "it",
+    "countries": [
+      "Italy"
+    ],
+    "filename": "it.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.059711"
+  },
+  "mx": {
+    "code": "mx",
+    "countries": [
+      "Mexico"
+    ],
+    "filename": "mx.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.002711"
+  },
+  "pk": {
+    "code": "pk",
+    "countries": [
+      "Pakistan"
+    ],
+    "filename": "pk.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.416122"
+  },
+  "pr": {
+    "code": "pr",
+    "countries": [
+      "Puerto Rico"
+    ],
+    "filename": "pr.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.416122"
+  },
+  "pt": {
+    "code": "pt",
+    "countries": [
+      "Portugal"
+    ],
+    "filename": "pt.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.086715"
+  },
+  "ru": {
+    "code": "ru",
+    "countries": [
+      "Russia"
+    ],
+    "filename": "ru.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.409127"
+  },
+  "tt": {
+    "code": "tt",
+    "countries": [
+      "Trinidad and Tobago"
+    ],
+    "filename": "tt.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-10T12:12:18.411126"
+  },
+  "us": {
+    "code": "us",
+    "countries": [
+      "United States"
+    ],
+    "filename": "us.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:51.018712"
+  },
+  "uy": {
+    "code": "uy",
+    "countries": [
+      "Uruguay"
+    ],
+    "filename": "uy.png",
+    "source": "Caché local existente",
+    "created_at": "2026-08-02T20:44:50.953198"
+  },
+  "ve": {
+    "code": "ve",
+    "countries": [
+      "Venezuela"
+    ],
+    "filename": "ve.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T14:10:50.894105"
+  },
+  "nz": {
+    "code": "nz",
+    "countries": [
+      "New Zealand"
+    ],
+    "filename": "nz.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:06:26.970669"
+  },
+  "id": {
+    "code": "id",
+    "countries": [
+      "Indonesia"
+    ],
+    "filename": "id.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.916159"
+  },
+  "cr": {
+    "code": "cr",
+    "countries": [
+      "Costa Rica"
+    ],
+    "filename": "cr.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.918931"
+  },
+  "ec": {
+    "code": "ec",
+    "countries": [
+      "Ecuador"
+    ],
+    "filename": "ec.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.920583"
+  },
+  "do": {
+    "code": "do",
+    "countries": [
+      "Dominican Republic"
+    ],
+    "filename": "do.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.925037"
+  },
+  "pa": {
+    "code": "pa",
+    "countries": [
+      "Panama"
+    ],
+    "filename": "pa.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.930570"
+  },
+  "gt": {
+    "code": "gt",
+    "countries": [
+      "Guatemala"
+    ],
+    "filename": "gt.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:11:45.939169"
+  },
+  "tr": {
+    "code": "tr",
+    "countries": [
+      "Turkiye"
+    ],
+    "filename": "tr.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:21:39.032872"
+  },
+  "cn": {
+    "code": "cn",
+    "countries": [
+      "China"
+    ],
+    "filename": "cn.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:38:34.516319"
+  },
+  "ph": {
+    "code": "ph",
+    "countries": [
+      "Philippines"
+    ],
+    "filename": "ph.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:50:39.967397"
+  },
+  "om": {
+    "code": "om",
+    "countries": [
+      "Oman"
+    ],
+    "filename": "om.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:50:39.969290"
+  },
+  "mt": {
+    "code": "mt",
+    "countries": [
+      "Malta"
+    ],
+    "filename": "mt.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:50:39.978999"
+  },
+  "tw": {
+    "code": "tw",
+    "countries": [
+      "Taiwan"
+    ],
+    "filename": "tw.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T22:50:39.980292"
+  },
+  "bb": {
+    "code": "bb",
+    "countries": [
+      "Barbados"
+    ],
+    "filename": "bb.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-10T23:03:12.031655"
+  },
+  "at": {
+    "code": "at",
+    "countries": [
+      "Austria"
+    ],
+    "filename": "at.png",
+    "source": "Caché local",
+    "created_at": "2026-08-10T23:46:50.747615"
+  },
+  "hk": {
+    "code": "hk",
+    "countries": [
+      "Hong Kong"
+    ],
+    "filename": "hk.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T10:50:27.938455"
+  },
+  "gr": {
+    "code": "gr",
+    "countries": [
+      "Greece"
+    ],
+    "filename": "gr.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:10:55.575426"
+  },
+  "kr": {
+    "code": "kr",
+    "countries": [
+      "Korea Republic of"
+    ],
+    "filename": "kr.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:14:22.669433"
+  },
+  "be": {
+    "code": "be",
+    "countries": [
+      "Belgium"
+    ],
+    "filename": "be.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:15:23.957513"
+  },
+  "se": {
+    "code": "se",
+    "countries": [
+      "Sweden"
+    ],
+    "filename": "se.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:15:36.758483"
+  },
+  "nl": {
+    "code": "nl",
+    "countries": [
+      "Netherlands"
+    ],
+    "filename": "nl.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:20:01.971276"
+  },
+  "cz": {
+    "code": "cz",
+    "countries": [
+      "Czech Republic"
+    ],
+    "filename": "cz.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T11:40:50.290063"
+  },
+  "za": {
+    "code": "za",
+    "countries": [
+      "South Africa"
+    ],
+    "filename": "za.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T12:15:59.290777"
+  },
+  "bg": {
+    "code": "bg",
+    "countries": [
+      "Bulgaria"
+    ],
+    "filename": "bg.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T12:26:12.765026"
+  },
+  "ke": {
+    "code": "ke",
+    "countries": [
+      "Kenya"
+    ],
+    "filename": "ke.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T12:28:29.648604"
+  },
+  "hr": {
+    "code": "hr",
+    "countries": [
+      "Croatia"
+    ],
+    "filename": "hr.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T12:59:51.135930"
+  },
+  "fi": {
+    "code": "fi",
+    "countries": [
+      "Finland"
+    ],
+    "filename": "fi.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T13:37:57.852434"
+  },
+  "no": {
+    "code": "no",
+    "countries": [
+      "Norway"
+    ],
+    "filename": "no.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T13:41:08.826908"
+  },
+  "rs": {
+    "code": "rs",
+    "countries": [
+      "Serbia"
+    ],
+    "filename": "rs.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T13:51:12.292679"
+  },
+  "my": {
+    "code": "my",
+    "countries": [
+      "Malaysia"
+    ],
+    "filename": "my.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T14:09:53.557490"
+  },
+  "pl": {
+    "code": "pl",
+    "countries": [
+      "Poland"
+    ],
+    "filename": "pl.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T14:50:11.285167"
+  },
+  "ua": {
+    "code": "ua",
+    "countries": [
+      "Ukraine"
+    ],
+    "filename": "ua.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T15:09:30.952239"
+  },
+  "sk": {
+    "code": "sk",
+    "countries": [
+      "Slovakia"
+    ],
+    "filename": "sk.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T15:19:55.442334"
+  },
+  "sm": {
+    "code": "sm",
+    "countries": [
+      "San Marino"
+    ],
+    "filename": "sm.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T15:52:31.822021"
+  },
+  "si": {
+    "code": "si",
+    "countries": [
+      "Slovenia"
+    ],
+    "filename": "si.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T16:34:04.842344"
+  },
+  "hu": {
+    "code": "hu",
+    "countries": [
+      "Hungary"
+    ],
+    "filename": "hu.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T16:45:58.317000"
+  },
+  "kw": {
+    "code": "kw",
+    "countries": [
+      "Kuwait"
+    ],
+    "filename": "kw.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T16:51:56.896357"
+  },
+  "ch": {
+    "code": "ch",
+    "countries": [
+      "Switzerland"
+    ],
+    "filename": "ch.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T16:52:32.448078"
+  },
+  "jp": {
+    "code": "jp",
+    "countries": [
+      "Japan"
+    ],
+    "filename": "jp.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T17:38:29.475404"
+  },
+  "ma": {
+    "code": "ma",
+    "countries": [
+      "Morocco"
+    ],
+    "filename": "ma.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T18:19:11.743735"
+  },
+  "pe": {
+    "code": "pe",
+    "countries": [
+      "Peru"
+    ],
+    "filename": "pe.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T20:09:49.928825"
+  },
+  "dk": {
+    "code": "dk",
+    "countries": [
+      "Denmark"
+    ],
+    "filename": "dk.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T20:41:34.229001"
+  },
+  "md": {
+    "code": "md",
+    "countries": [
+      "Moldova"
+    ],
+    "filename": "md.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T21:34:29.263078"
+  },
+  "cu": {
+    "code": "cu",
+    "countries": [
+      "Cuba"
+    ],
+    "filename": "cu.png",
+    "source": "FlagCDN PNG",
+    "created_at": "2026-08-11T22:41:00.746008"
+  }
+}

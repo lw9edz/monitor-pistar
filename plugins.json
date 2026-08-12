@@ -1,0 +1,34 @@
+{
+  "tg_activity": {
+    "installed": true,
+    "enabled": true
+  },
+  "ponchos": {
+    "installed": true,
+    "enabled": false
+  },
+  "listening": {
+    "installed": true,
+    "enabled": true
+  },
+  "station_registry": {
+    "installed": true,
+    "enabled": true
+  },
+  "dmr_round": {
+    "installed": true,
+    "enabled": false
+  },
+  "clocks": {
+    "installed": true,
+    "enabled": true
+  },
+  "identity": {
+    "installed": true,
+    "enabled": true
+  },
+  "alerts": {
+    "installed": true,
+    "enabled": true
+  }
+}

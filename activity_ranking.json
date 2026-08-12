@@ -1,0 +1,83 @@
+{
+  "4000|9": {
+    "callsign": "—",
+    "dmr_id": "4000",
+    "name": "Resolviendo…",
+    "talkgroup": "9",
+    "transmissions": 3,
+    "ponchos": 0,
+    "last_seen": "15:17:51"
+  },
+  "LW9EDZ|732": {
+    "callsign": "LW9EDZ",
+    "dmr_id": "—",
+    "name": "ROBERTO CARLOS BENITEZ",
+    "talkgroup": "732",
+    "transmissions": 1,
+    "ponchos": 0,
+    "last_seen": "13:41:52"
+  },
+  "HK7OHV|732": {
+    "callsign": "HK7OHV",
+    "dmr_id": "7320215",
+    "name": "Tairo",
+    "talkgroup": "732",
+    "transmissions": 1,
+    "ponchos": 0,
+    "last_seen": "13:44:44"
+  },
+  "LW9EDZ|4000": {
+    "callsign": "LW9EDZ",
+    "dmr_id": "—",
+    "name": "ROBERTO CARLOS BENITEZ",
+    "talkgroup": "4000",
+    "transmissions": 2,
+    "ponchos": 0,
+    "last_seen": "15:17:47"
+  },
+  "EA5WM|214": {
+    "callsign": "EA5WM",
+    "dmr_id": "2145466",
+    "name": "Toni",
+    "talkgroup": "214",
+    "transmissions": 4,
+    "ponchos": 0,
+    "last_seen": "15:25:35"
+  },
+  "EA3IJA|214": {
+    "callsign": "EA3IJA",
+    "dmr_id": "2140489",
+    "name": "David",
+    "talkgroup": "214",
+    "transmissions": 4,
+    "ponchos": 0,
+    "last_seen": "15:24:46"
+  },
+  "EA6GO|214": {
+    "callsign": "EA6GO",
+    "dmr_id": "2140937",
+    "name": "Pedro",
+    "talkgroup": "214",
+    "transmissions": 1,
+    "ponchos": 0,
+    "last_seen": "15:26:03"
+  },
+  "EA4GTR|214": {
+    "callsign": "EA4GTR",
+    "dmr_id": "2144330",
+    "name": "Coyote",
+    "talkgroup": "214",
+    "transmissions": 1,
+    "ponchos": 0,
+    "last_seen": "15:28:38"
+  },
+  "LU4EM|214": {
+    "callsign": "LU4EM",
+    "dmr_id": "—",
+    "name": "CLAUDIO GUILLERMO MARQUET",
+    "talkgroup": "214",
+    "transmissions": 1,
+    "ponchos": 0,
+    "last_seen": "15:30:04"
+  }
+}

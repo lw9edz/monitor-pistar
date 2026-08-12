@@ -1,0 +1,902 @@
+[
+  {
+    "dmr_id": "2140546",
+    "callsign": "EA2PZ",
+    "name": "Jose-Julian",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.409663"
+  },
+  {
+    "dmr_id": "2149570",
+    "callsign": "EA3JCJ",
+    "name": "Pablo",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.405456"
+  },
+  {
+    "dmr_id": "2144330",
+    "callsign": "EA4GTR",
+    "name": "Coyote",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.402310"
+  },
+  {
+    "dmr_id": "2140937",
+    "callsign": "EA6GO",
+    "name": "Pedro",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.398327"
+  },
+  {
+    "dmr_id": "2145466",
+    "callsign": "EA5WM",
+    "name": "Toni",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.393734"
+  },
+  {
+    "dmr_id": "2140489",
+    "callsign": "EA3IJA",
+    "name": "David",
+    "country": "Spain",
+    "talkgroup": "214",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T12:31:48.388768"
+  },
+  {
+    "dmr_id": "7320215",
+    "callsign": "HK7OHV",
+    "name": "Tairo",
+    "country": "Colombia",
+    "talkgroup": "732",
+    "flag_code": "co",
+    "updated_at": "2026-08-12T12:31:48.347239"
+  },
+  {
+    "dmr_id": "4615690",
+    "callsign": "BG7SFS",
+    "name": "LI",
+    "country": "China",
+    "talkgroup": "91",
+    "flag_code": "cn",
+    "updated_at": "2026-08-12T12:31:48.337488"
+  },
+  {
+    "dmr_id": "5051695",
+    "callsign": "VK2GAP",
+    "name": "Alfred",
+    "country": "Australia",
+    "talkgroup": "91",
+    "flag_code": "au",
+    "updated_at": "2026-08-12T12:31:48.333359"
+  },
+  {
+    "dmr_id": "7246793",
+    "callsign": "PU2VGB",
+    "name": "Marcello",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-12T12:31:48.326443"
+  },
+  {
+    "dmr_id": "5053390",
+    "callsign": "VK3VW",
+    "name": "Rowan",
+    "country": "Australia",
+    "talkgroup": "91",
+    "flag_code": "au",
+    "updated_at": "2026-08-12T12:31:48.321939"
+  },
+  {
+    "dmr_id": "3197981",
+    "callsign": "N6BSD",
+    "name": "Brian",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-12T12:31:48.300280"
+  },
+  {
+    "dmr_id": "7244983",
+    "callsign": "PY2VET",
+    "name": "Jose",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-12T12:31:48.296936"
+  },
+  {
+    "dmr_id": "5100368",
+    "callsign": "YC1MCD",
+    "name": "Nenda",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-12T12:31:48.283565"
+  },
+  {
+    "dmr_id": "3226691",
+    "callsign": "KF0WSB",
+    "name": "Ryan",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-12T12:31:48.281767"
+  },
+  {
+    "dmr_id": "7243036",
+    "callsign": "PY1PID",
+    "name": "Luiz",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-12T12:31:48.279623"
+  },
+  {
+    "dmr_id": "7160100",
+    "callsign": "OA4ELI",
+    "name": "Georgios",
+    "country": "Peru",
+    "talkgroup": "91",
+    "flag_code": "pe",
+    "updated_at": "2026-08-12T12:31:48.268364"
+  },
+  {
+    "dmr_id": "3166149",
+    "callsign": "W1OOD",
+    "name": "David",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-12T12:31:48.265026"
+  },
+  {
+    "dmr_id": "3201990",
+    "callsign": "KD3BZM",
+    "name": "Todd",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-12T12:31:48.243983"
+  },
+  {
+    "dmr_id": "5100999",
+    "callsign": "YB2JBV",
+    "name": "Agustinus",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-12T12:31:48.235688"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU4EM",
+    "name": "CLAUDIO GUILLERMO MARQUET",
+    "country": "Argentina",
+    "talkgroup": "214",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T12:30:08.670018"
+  },
+  {
+    "dmr_id": "4000",
+    "callsign": "—",
+    "name": "Sin resolver",
+    "country": "",
+    "talkgroup": "9",
+    "flag_code": "",
+    "updated_at": "2026-08-12T12:17:55.599830"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LW9EDZ",
+    "name": "ROBERTO CARLOS BENITEZ",
+    "country": "Argentina",
+    "talkgroup": "4000",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T12:17:51.419461"
+  },
+  {
+    "dmr_id": "2148294",
+    "callsign": "EA7LAJ",
+    "name": "José",
+    "country": "Spain",
+    "talkgroup": "7229",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T00:53:17.491444"
+  },
+  {
+    "dmr_id": "3116527",
+    "callsign": "N2FUR",
+    "name": "Gustavo",
+    "country": "United States",
+    "talkgroup": "732",
+    "flag_code": "us",
+    "updated_at": "2026-08-12T00:53:17.323168"
+  },
+  {
+    "dmr_id": "2683133",
+    "callsign": "CT1CRR",
+    "name": "Hermes",
+    "country": "Portugal",
+    "talkgroup": "732",
+    "flag_code": "pt",
+    "updated_at": "2026-08-12T00:53:17.310666"
+  },
+  {
+    "dmr_id": "7320492",
+    "callsign": "HK4PBV",
+    "name": "Diego Fernando",
+    "country": "Colombia",
+    "talkgroup": "732",
+    "flag_code": "co",
+    "updated_at": "2026-08-12T00:53:17.305282"
+  },
+  {
+    "dmr_id": "7320423",
+    "callsign": "HK3BKY",
+    "name": "Eugenio",
+    "country": "Colombia",
+    "talkgroup": "732",
+    "flag_code": "co",
+    "updated_at": "2026-08-12T00:53:17.303023"
+  },
+  {
+    "dmr_id": "7320783",
+    "callsign": "HJ4JCV",
+    "name": "Juan",
+    "country": "Colombia",
+    "talkgroup": "732",
+    "flag_code": "co",
+    "updated_at": "2026-08-12T00:53:17.276079"
+  },
+  {
+    "dmr_id": "3708061",
+    "callsign": "HI8X",
+    "name": "Mejico",
+    "country": "Dominican Republic",
+    "talkgroup": "732",
+    "flag_code": "do",
+    "updated_at": "2026-08-12T00:53:17.272756"
+  },
+  {
+    "dmr_id": "7301250",
+    "callsign": "CE3ALB",
+    "name": "Andres",
+    "country": "Chile",
+    "talkgroup": "732",
+    "flag_code": "cl",
+    "updated_at": "2026-08-12T00:53:17.269096"
+  },
+  {
+    "dmr_id": "2142157",
+    "callsign": "EA2DPV",
+    "name": "Pedro Luis",
+    "country": "Spain",
+    "talkgroup": "732",
+    "flag_code": "es",
+    "updated_at": "2026-08-12T00:53:17.264605"
+  },
+  {
+    "dmr_id": "3700149",
+    "callsign": "HI5NAT",
+    "name": "Aguisnaldo",
+    "country": "Dominican Republic",
+    "talkgroup": "732",
+    "flag_code": "do",
+    "updated_at": "2026-08-12T00:53:17.261637"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU2CSG",
+    "name": "JUAN MANUEL CASTELLVI",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T00:48:47.261123"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU8EHV",
+    "name": "MAURICIO ALBERTO CAPEL",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T00:45:50.059640"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU5AM",
+    "name": "ENRIQUE GABRIEL JERABEK",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T00:33:28.135285"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU4ATA",
+    "name": "GUSTAVO ALFREDO ROMANO",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T00:16:00.221603"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU4RAD",
+    "name": "RAMON CESAR BORDON VEGA",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-12T00:04:13.905785"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU7FWM",
+    "name": "ANGEL WALTER MONTERO",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:59:43.571876"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU2FRH",
+    "name": "JOSE LUIS LODI",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:41:38.212080"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU4JNC",
+    "name": "MARTIN NICOLAS CURUCHET",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:38:39.107736"
+  },
+  {
+    "dmr_id": "7480138",
+    "callsign": "CX4AT",
+    "name": "Cesar",
+    "country": "Uruguay",
+    "talkgroup": "7229",
+    "flag_code": "uy",
+    "updated_at": "2026-08-11T23:38:12.532584"
+  },
+  {
+    "dmr_id": "3680119",
+    "callsign": "CO5WE",
+    "name": "Yuriesky",
+    "country": "Cuba",
+    "talkgroup": "7229",
+    "flag_code": "cu",
+    "updated_at": "2026-08-11T23:14:42.016209"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU5CMA",
+    "name": "CLAUDIO GUSTAVO GOMEZ",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:14:22.013641"
+  },
+  {
+    "dmr_id": "7160062",
+    "callsign": "OA4DFM",
+    "name": "Dante",
+    "country": "Peru",
+    "talkgroup": "7229",
+    "flag_code": "pe",
+    "updated_at": "2026-08-11T23:13:52.860820"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU3EPZ",
+    "name": "PABLO GABRIEL ZINTSIRTSIAN",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:10:37.148937"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU3DCS",
+    "name": "DANIEL CLAUDIO SCHOJ",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T23:08:12.381455"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU1YGT",
+    "name": "LUIS MARIO GAUNA",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T22:57:57.632558"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU2DBW",
+    "name": "FERNANDO IGNACIO SILVA",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T22:47:20.604810"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU4YS",
+    "name": "JUAN CARLOS ESAINS",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T22:22:12.360782"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU1APS",
+    "name": "PABLO SEVERI",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T22:17:45.027272"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU9DKU",
+    "name": "ESTHER ELISA TIEFTRUNK",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T22:12:38.318450"
+  },
+  {
+    "dmr_id": "3110999",
+    "callsign": "W5GJT",
+    "name": "Gene",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T22:03:16.543708"
+  },
+  {
+    "dmr_id": "3225449",
+    "callsign": "W6IMG",
+    "name": "Mark",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T22:02:32.829267"
+  },
+  {
+    "dmr_id": "7229",
+    "callsign": "—",
+    "name": "Sin resolver",
+    "country": "",
+    "talkgroup": "7229",
+    "flag_code": "",
+    "updated_at": "2026-08-11T22:01:12.248728"
+  },
+  {
+    "dmr_id": "2590022",
+    "callsign": "ER1CW",
+    "name": "Victor",
+    "country": "Moldova",
+    "talkgroup": "91",
+    "flag_code": "md",
+    "updated_at": "2026-08-11T22:00:49.053829"
+  },
+  {
+    "dmr_id": "2060927",
+    "callsign": "ON3DGH",
+    "name": "Marc",
+    "country": "Belgium",
+    "talkgroup": "91",
+    "flag_code": "be",
+    "updated_at": "2026-08-11T21:59:23.621275"
+  },
+  {
+    "dmr_id": "3225024",
+    "callsign": "KE2IIG",
+    "name": "Charles",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:58:54.263386"
+  },
+  {
+    "dmr_id": "3180977",
+    "callsign": "N3CFD",
+    "name": "John",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:58:09.374967"
+  },
+  {
+    "dmr_id": "—",
+    "callsign": "LU2ALS",
+    "name": "SUNG HWA LIM",
+    "country": "Argentina",
+    "talkgroup": "7229",
+    "flag_code": "ar",
+    "updated_at": "2026-08-11T21:56:56.574030"
+  },
+  {
+    "dmr_id": "2190065",
+    "callsign": "9A3DZL",
+    "name": "Nebojsa",
+    "country": "Croatia",
+    "talkgroup": "91",
+    "flag_code": "hr",
+    "updated_at": "2026-08-11T21:56:33.884405"
+  },
+  {
+    "dmr_id": "3226981",
+    "callsign": "KG4IMO",
+    "name": "Jason",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:54:56.175318"
+  },
+  {
+    "dmr_id": "7246358",
+    "callsign": "PU2VSO",
+    "name": "Iglesias",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-11T21:53:26.287067"
+  },
+  {
+    "dmr_id": "4040285",
+    "callsign": "VU2NQD",
+    "name": "Vijay",
+    "country": "India",
+    "talkgroup": "91",
+    "flag_code": "in",
+    "updated_at": "2026-08-11T21:52:11.515951"
+  },
+  {
+    "dmr_id": "3027370",
+    "callsign": "VE3UQH",
+    "name": "Felix",
+    "country": "Canada",
+    "talkgroup": "91",
+    "flag_code": "ca",
+    "updated_at": "2026-08-11T21:51:01.732768"
+  },
+  {
+    "dmr_id": "3169112",
+    "callsign": "KE7RTB",
+    "name": "Andy",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:48:21.401585"
+  },
+  {
+    "dmr_id": "4660397",
+    "callsign": "BX7AEN",
+    "name": "Charles",
+    "country": "Taiwan",
+    "talkgroup": "91",
+    "flag_code": "tw",
+    "updated_at": "2026-08-11T21:47:03.285117"
+  },
+  {
+    "dmr_id": "3226654",
+    "callsign": "KO6ONS",
+    "name": "Howard",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:47:03.276067"
+  },
+  {
+    "dmr_id": "7303535",
+    "callsign": "CD5RSN",
+    "name": "Rogelio",
+    "country": "Chile",
+    "talkgroup": "91",
+    "flag_code": "cl",
+    "updated_at": "2026-08-11T21:45:53.847853"
+  },
+  {
+    "dmr_id": "5020779",
+    "callsign": "9M2TLT",
+    "name": "Nash",
+    "country": "Malaysia",
+    "talkgroup": "91",
+    "flag_code": "my",
+    "updated_at": "2026-08-11T21:45:53.843538"
+  },
+  {
+    "dmr_id": "3026711",
+    "callsign": "VE6WWV",
+    "name": "Wayne",
+    "country": "Canada",
+    "talkgroup": "91",
+    "flag_code": "ca",
+    "updated_at": "2026-08-11T21:45:18.533503"
+  },
+  {
+    "dmr_id": "3195736",
+    "callsign": "KE2ADZ",
+    "name": "Rogelio Esteban",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:42:01.822199"
+  },
+  {
+    "dmr_id": "5100056",
+    "callsign": "YC1JEL",
+    "name": "Dede",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-11T21:41:16.352164"
+  },
+  {
+    "dmr_id": "3162278",
+    "callsign": "KD8JIP",
+    "name": "Fred",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:37:40.629156"
+  },
+  {
+    "dmr_id": "2063052",
+    "callsign": "ON5CNN",
+    "name": "Philippe",
+    "country": "Belgium",
+    "talkgroup": "91",
+    "flag_code": "be",
+    "updated_at": "2026-08-11T21:27:57.090076"
+  },
+  {
+    "dmr_id": "7242630",
+    "callsign": "PU2RSZ",
+    "name": "Renato",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-11T21:27:57.074795"
+  },
+  {
+    "dmr_id": "7246919",
+    "callsign": "PU7GDX",
+    "name": "Victor",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-11T21:23:49.489000"
+  },
+  {
+    "dmr_id": "3185277",
+    "callsign": "KG6AAQ",
+    "name": "Anthony",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:23:32.742634"
+  },
+  {
+    "dmr_id": "2501130",
+    "callsign": "R3IDA",
+    "name": "Oleg",
+    "country": "Russia",
+    "talkgroup": "91",
+    "flag_code": "ru",
+    "updated_at": "2026-08-11T21:20:14.384050"
+  },
+  {
+    "dmr_id": "3226147",
+    "callsign": "KO6OKI",
+    "name": "Bob",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:20:14.379157"
+  },
+  {
+    "dmr_id": "3148760",
+    "callsign": "K5WTC",
+    "name": "Fred",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:18:19.360518"
+  },
+  {
+    "dmr_id": "3223833",
+    "callsign": "KO6NGM",
+    "name": "Jose",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:16:54.020107"
+  },
+  {
+    "dmr_id": "3208686",
+    "callsign": "KJ5GYB",
+    "name": "Rocky",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:15:45.748645"
+  },
+  {
+    "dmr_id": "3209938",
+    "callsign": "K8PTP",
+    "name": "Edward",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:12:29.445516"
+  },
+  {
+    "dmr_id": "3214466",
+    "callsign": "KA9FON",
+    "name": "Milton",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T21:08:23.931067"
+  },
+  {
+    "dmr_id": "2190724",
+    "callsign": "9A7AUZ",
+    "name": "Vilko",
+    "country": "Croatia",
+    "talkgroup": "91",
+    "flag_code": "hr",
+    "updated_at": "2026-08-11T20:58:50.051677"
+  },
+  {
+    "dmr_id": "3226024",
+    "callsign": "K5BIB",
+    "name": "Carl",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T20:56:11.764402"
+  },
+  {
+    "dmr_id": "5100963",
+    "callsign": "YC3IRF",
+    "name": "Irfan",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-11T20:54:00.835609"
+  },
+  {
+    "dmr_id": "3025306",
+    "callsign": "VA3PLJ",
+    "name": "Jason",
+    "country": "Canada",
+    "talkgroup": "91",
+    "flag_code": "ca",
+    "updated_at": "2026-08-11T20:51:58.948076"
+  },
+  {
+    "dmr_id": "5101610",
+    "callsign": "YD1ACE",
+    "name": "Jeki",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-11T20:51:30.031207"
+  },
+  {
+    "dmr_id": "2384217",
+    "callsign": "OZ13JK",
+    "name": "TBP",
+    "country": "Denmark",
+    "talkgroup": "91",
+    "flag_code": "dk",
+    "updated_at": "2026-08-11T20:50:22.203147"
+  },
+  {
+    "dmr_id": "5151785",
+    "callsign": "DU7EFX",
+    "name": "Jufel",
+    "country": "Philippines",
+    "talkgroup": "91",
+    "flag_code": "ph",
+    "updated_at": "2026-08-11T20:50:22.193337"
+  },
+  {
+    "dmr_id": "3105839",
+    "callsign": "KM6UED",
+    "name": "Charles",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T20:43:46.033138"
+  },
+  {
+    "dmr_id": "4614160",
+    "callsign": "BG7TCJ",
+    "name": "Nongxiaojun",
+    "country": "China",
+    "talkgroup": "91",
+    "flag_code": "cn",
+    "updated_at": "2026-08-11T20:42:07.193859"
+  },
+  {
+    "dmr_id": "3221239",
+    "callsign": "W9YK",
+    "name": "Todd",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T20:40:48.590457"
+  },
+  {
+    "dmr_id": "7246756",
+    "callsign": "PP5NY",
+    "name": "Henrique",
+    "country": "Brazil",
+    "talkgroup": "91",
+    "flag_code": "br",
+    "updated_at": "2026-08-11T20:39:47.448611"
+  },
+  {
+    "dmr_id": "3300589",
+    "callsign": "WP4TNV",
+    "name": "Jose",
+    "country": "Puerto Rico",
+    "talkgroup": "91",
+    "flag_code": "pr",
+    "updated_at": "2026-08-11T20:39:30.375524"
+  },
+  {
+    "dmr_id": "5051359",
+    "callsign": "VK4UE",
+    "name": "John",
+    "country": "Australia",
+    "talkgroup": "91",
+    "flag_code": "au",
+    "updated_at": "2026-08-11T20:38:23.826598"
+  },
+  {
+    "dmr_id": "3210158",
+    "callsign": "KD2YUY",
+    "name": "Charles",
+    "country": "United States",
+    "talkgroup": "91",
+    "flag_code": "us",
+    "updated_at": "2026-08-11T20:35:38.546233"
+  },
+  {
+    "dmr_id": "5101487",
+    "callsign": "YC5KWZ",
+    "name": "Ihsan",
+    "country": "Indonesia",
+    "talkgroup": "91",
+    "flag_code": "id",
+    "updated_at": "2026-08-11T20:34:43.861138"
+  }
+]
